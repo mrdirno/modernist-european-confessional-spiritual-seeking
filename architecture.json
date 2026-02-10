@@ -1,0 +1,62 @@
+{
+  "book_id": "modernist-european-confessional-spiritual-seeking",
+  "title": "The Alchemy of Dread",
+  "tagline": "A dislocated art restorer flees to Paris seeking a raw, spiritual ache, only to find himself composing a liturgy of unsent letters in a city of profound, waiting silence.",
+  "target_words": 63226,
+  "actual_words": 63226,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "Exile and Dislocation",
+    "The Search for Authentic Experience",
+    "The Weight of Silence and Absence",
+    "Confession and Unspoken Truths"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Bronze Silence of Montmartre",
+      "words": 7025
+    },
+    {
+      "ch": 2,
+      "title": "A Tourist in the Cracks",
+      "words": 7025
+    },
+    {
+      "ch": 3,
+      "title": "A Cello String of Absence",
+      "words": 7025
+    },
+    {
+      "ch": 4,
+      "title": "The Shape We Brought Home",
+      "words": 7025
+    },
+    {
+      "ch": 5,
+      "title": "The Alchemy of Dread",
+      "words": 7025
+    },
+    {
+      "ch": 6,
+      "title": "A Corridor of Vacuum",
+      "words": 7025
+    },
+    {
+      "ch": 7,
+      "title": "The Cessation of All Others",
+      "words": 7025
+    },
+    {
+      "ch": 8,
+      "title": "The Nakedness of Sound",
+      "words": 7025
+    },
+    {
+      "ch": 9,
+      "title": "A Hollow, Clean Ache",
+      "words": 7025
+    }
+  ]
+}
